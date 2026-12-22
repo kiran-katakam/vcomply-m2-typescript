@@ -1,0 +1,12 @@
+{
+  "name": "vcomply-m2-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "practice:1": "node dist/practice-1.js",
+    "practice:2": "node dist/practice-2.js",
+    "start": "node dist/library.js"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}
